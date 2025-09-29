@@ -1,0 +1,17 @@
+using System.Collections.Generic;
+
+namespace CarXTest
+{
+    public static class ListExtensions
+    {
+        public static bool InRange<T>(this IReadOnlyList<T> list, int index)
+        {
+            return index >= 0 && index < list.Count;
+        }
+        
+        public static T Random<T>(this IReadOnlyList<T> list)
+        {
+            return list[UnityEngine.Random.Range(0, list.Count)];
+        }
+    }
+}
