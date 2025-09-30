@@ -15,7 +15,7 @@ namespace CarXTest
             }
             
             if (logError)
-                Debug.LogError($"Invalid object to cast: {obj?.GetType().Name}. Expected '{nameof(TDerived)}' or subclass of it.");
+                Debug.LogError($"Invalid object to cast: {obj?.GetType().Name}. Expected '{typeof(TDerived).Name}' or subclass of it.");
 
             result = default;
             return false;
